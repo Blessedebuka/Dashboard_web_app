@@ -42,7 +42,7 @@ Placed as a top-level slicer in the Power BI report, `order_status` lets users s
 * **Hierarchical Product Drill-Down:** Normalizing the product hierarchy enables seamless drill-down from **Product Category → Product Subcategory → Product** across both total and delivered order views.
 
 ## Dashboard Preview
-![Power BI Order Transaction Analysis Dashboard](dashboard-preview_exec_summary_details.png)
+![Power BI Order Transaction Analysis Dashboard](dashboard-preview_exec_summary.png)
 
 ![Power BI Order Transaction Analysis Dashboard](dashboard-preview_customer_details.png)
 
