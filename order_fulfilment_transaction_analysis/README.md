@@ -22,7 +22,7 @@ In Power BI's **Model view**, the `orders` fact table connects to the normalized
 * `products` (`1`) → `orders` (`*`) on product ID
 * `customers` (`1`) → `orders` (`*`) on customer ID
 
-![Power BI Model View Relationships](assets/model-view.png)
+![Power BI Model View Relationships](model-view.png)
 
 ### Modeling Highlights
 * **Predictable Filter Propagation:** Single-direction filtering allows selections in `product_category`, `product_subcategory`, `products`, or `customers` to filter `orders` cleanly without relationship ambiguity.
@@ -42,11 +42,11 @@ Placed as a top-level slicer in the Power BI report, `order_status` lets users s
 * **Hierarchical Product Drill-Down:** Normalizing the product hierarchy enables seamless drill-down from **Product Category → Product Subcategory → Product** across both total and delivered order views.
 
 ## Dashboard Preview
-![Power BI Order Transaction Analysis Dashboard](assets/dashboard-preview_exec_summary_details.png)
+![Power BI Order Transaction Analysis Dashboard](dashboard-preview_exec_summary_details.png)
 
-![Power BI Order Transaction Analysis Dashboard](assets/dashboard-preview_customer_details.png)
+![Power BI Order Transaction Analysis Dashboard](dashboard-preview_customer_details.png)
 
-![Power BI Order Transaction Analysis Dashboard](assets/dashboard-preview_product_details.png)
+![Power BI Order Transaction Analysis Dashboard](dashboard-preview_product_details.png)
 
 ## How to Use This Report
 1. Clone or download this repository and open the `.pbix` file in **Power BI Desktop**.
