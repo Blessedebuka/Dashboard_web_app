@@ -21,10 +21,15 @@ Welcome to my Portfolio! This repository showcases end-to-end projects spanning 
     * Structured a robust Star Schema data model using dedicated dimension and measure tables.
     * Conducted manager risk profilingand mapped monthly attrition trends against employee satisfaction tiers.
 
-   ---
-
-##   Core Technical Skills
-* **Programming & ML:** Python (Pandas, Numpy, Skikit-Learn, Matplotlib, Seaborn)
+   
+### 3. [Order Fulfillment & Transaction Analysis  Dashboard](./order_fulfilment_transaction_analysis/)
+  **Domain:** Business Intelligence * Sales Analysis
+  **Tech Stack:**  Power Query, Power BI, Database Normalization, DAX, Star & Snow Flake Data Modeling.
+  **Key Highlights:**
+  * Built a 3-page interactive sales dashboard tracking KPIs, product performances and too customers.
+  * Structured a robust Star and Snow Flake Schema data model using dedicated dimension and measure tables
+  * 
+Core Technical tables.ableskillfunctionsgramming & ML:** Python (Pandas, Numpy, Skikit-Learn, Matplotlib, Seaborn)
 * **SQL & Database:** Data Extraction, Aggregations, Joins, Window functions
 * **Business Intelligence:** Power BI, (DAX, Data Modeling, Star Schema, Dashboard Design)
 * **Analytics Technologies:** Exploratory Data Analysis (EDA), Feature Scaling, Customer Segmentation, KPI Tracking
