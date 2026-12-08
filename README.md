@@ -28,9 +28,10 @@ Welcome to my Portfolio! This repository showcases end-to-end projects spanning 
   **Key Highlights:**
   * Built a 3-page interactive sales dashboard tracking KPIs, product performances and too customers.
   * Structured a robust Star and Snow Flake Schema data model using dedicated dimension and measure tables
-  * 
+  * Obtained an "order_status" column to filter delivered orders, as most of the orders weren't delivered.
+    
 Core Technical Skills
-Python Programming & PythonPythonthon (Pandas, Numpy, Skikit-Learn, Matplotlib, Seaborn)
+* **Python & ML:** (Pandas, Numpy, Skikit-Learn, Matplotlib, Seaborn)
 * **SQL & Database:** Data Extraction, Aggregations, Joins, Window functions
 * **Business Intelligence:** Power BI, (DAX, Data Modeling, Star Schema, Dashboard Design)
 * **Analytics Technologies:** Exploratory Data Analysis (EDA), Feature Scaling, Customer Segmentation, KPI Tracking
